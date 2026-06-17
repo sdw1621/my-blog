@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(C:\\obsi_1\\private\\**)",
+      "Write(C:\\obsi_1\\private\\**)"
+    ],
+    "additionalDirectories": [
+      "C:\\obsi_1\\private"
+    ]
+  }
+}

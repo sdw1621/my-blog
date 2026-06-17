@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "til-2026-06-17",
+    "title": "오늘 배운 것 — 2026년 06월 17일",
+    "date": "2026-06-17",
+    "tags": ["TIL"],
+    "file": "posts/til-2026-06-17.md"
+  },
+  {
+    "slug": "today-i-learned",
+    "title": "오늘 배운 것",
+    "date": "2026-06-17",
+    "tags": ["TIL", "HTML", "CSS", "JavaScript"],
+    "file": "posts/today-i-learned.md"
+  },
+  {
+    "slug": "static-site-tips",
+    "title": "정적 사이트를 가볍게 유지하는 법",
+    "date": "2026-06-12",
+    "tags": ["웹개발", "정적사이트"],
+    "file": "posts/static-site-tips.md"
+  },
+  {
+    "slug": "hello-world",
+    "title": "Hello, World! — 첫 번째 포스트",
+    "date": "2026-06-17",
+    "tags": ["일상", "블로그"],
+    "file": "posts/hello-world.md"
+  },
+  {
+    "slug": "markdown-guide",
+    "title": "마크다운 스타일 가이드",
+    "date": "2026-06-16",
+    "tags": ["가이드", "마크다운"],
+    "file": "posts/markdown-guide.md"
+  }
+]
