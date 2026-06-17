@@ -10,8 +10,9 @@ document.addEventListener('DOMContentLoaded', function () {
   if (!btn) return;
 
   function updateButton(theme) {
-    btn.textContent = theme === 'dark' ? '☀️' : '🌙';
-    btn.setAttribute('aria-label', theme === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환');
+    // 두 가지 네온 팔레트 전환 (시안/마젠타 ↔ 그린/핑크)
+    btn.textContent = theme === 'dark' ? '◇ CYAN' : '◆ GREEN';
+    btn.setAttribute('aria-label', theme === 'dark' ? '그린 네온으로 전환' : '시안 네온으로 전환');
   }
 
   const current = document.documentElement.getAttribute('data-theme') || 'light';
